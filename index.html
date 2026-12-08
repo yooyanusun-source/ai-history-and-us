@@ -269,6 +269,54 @@ main .archive-learn p{margin:.65rem 0 1.2rem;line-height:1.85}
 .archive-learn .learn-chain{margin:.5rem 0;padding-left:1.5em;line-height:1.7}
 @media(max-width:550px){.archive-learn .learn-flow{grid-template-columns:1fr}.archive-learn summary{padding:.65rem .8rem}.archive-learn .learn-body{padding:.7rem .8rem}}
 </style>
+<style id="mobile-exhibition-spacing">
+/* Phone-width exhibition rhythm: pause between scenes, keep captions and controls together. */
+@media screen and (max-width: 48rem) {
+  :root { --reading-line: 3.8; --paragraph-gap: 12.6rem; }
+  .hero { padding-block: clamp(3.8rem, 9vw, 5rem); gap: 3rem; }
+  .hero-copy p+p { margin-block-start: 1.2rem; }
+  .room,
+  .archive-make,
+  .archive-letter,
+  .archive-video,
+  .guestbook-preview { padding-block: clamp(12rem, 32vw, 16rem); }
+  #why.room { padding-block-start: clamp(8rem, 24vw, 12rem); }
+  .intro { margin-block: 5.2rem 8.5rem; }
+  .archive-portrait { margin-block-end: 4.5rem; }
+  .case-history { margin-block: 6.5rem; }
+  .case-event p { margin-block: 2.35rem; }
+  .case-training { margin-block: 5.25rem; }
+  .case-grid, .history-grid { row-gap: 3rem; }
+  .memory-gallery { margin-block: 3.25rem 4.75rem; }
+  .learn-map, .sift-visual { margin-block: 3.3rem 5rem; }
+  .twocol, .data-grid { margin-block-start: 4rem; row-gap: 3rem; }
+  .scene .practice-photo, .scene .slide-section { margin-block-start: 2rem; }
+  .archive-desk { margin-block-start: 5.5rem; }
+  .verification-context, .ending-examples, .short-grid { row-gap: 2.4rem; }
+  .ai-work-example { margin-block: 3rem 4.5rem; }
+  .start-note { margin-block: 2.25rem; }
+  .mini-ocr { margin-block-start: 6.5rem; }
+  .archive-learn { margin-block: clamp(7.6rem, 16vw, 14rem); }
+  .archive-learn details { margin-block: 1.35rem; }
+  main .archive-learn .learn-body p { margin-block: 1.4rem 2.5rem; line-height: 2.1; }
+  main .archive-letter p+p { margin-block-start: 8.4rem; }
+  .archive-letter h3:not(:first-child) { margin-block-start: 10rem; }
+  .archive-letter .letter-signature { margin-block-start: 9rem; }
+  .short-featured { margin-block-start: 4.5rem; }
+  .short-group-title { margin-block: 6rem 2.25rem; }
+}
+@media screen and (max-width: 480px) {
+  .slide-samples { row-gap: 1.65rem; }
+}
+</style>
+<style id="exhibit-contact-style">
+footer.wrap .exhibit-contact{margin-block-start:.85rem;line-height:1.7}
+footer.wrap .exhibit-contact a{display:inline-block;padding-block:.25rem;white-space:nowrap}
+</style>
+<style id="exhibit-support-style">
+footer.wrap .exhibit-support-rule{border:0;border-block-start:1px solid var(--line,#cdbda8);margin:1.35rem 0}
+footer.wrap .exhibit-support-credit{line-height:1.85;margin:0}
+</style>
 </head>
 <body>
 <header><div class="wrap hero"><div class="hero-copy">
@@ -617,7 +665,13 @@ main .archive-learn p{margin:.65rem 0 1.2rem;line-height:1.85}
 <div id="guestbook-list" aria-label="공개된 댓글"></div>
 </section>
 </main>
-<footer class="wrap"><p>사람사는세상 노무현재단 부산지역위원회 서구지회</p></footer>
+<footer class="wrap">
+<hr class="exhibit-support-rule">
+<p class="exhibit-support-credit">본 참여 교육 「AI와 역사 그리고 나」는 사람사는세상 노무현재단 부산지역위원회의 소모임 지원 사업으로 진행했습니다.</p>
+<hr class="exhibit-support-rule">
+<p>사람사는세상 노무현재단 부산지역위원회 서구지회</p>
+<p class="exhibit-contact">문의처 <a href="tel:+821065821255">010-6582-1255</a> 유양선</p>
+</footer>
 <script>
 (() => {
 const section=document.querySelector('#guestbook');
